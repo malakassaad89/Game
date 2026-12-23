@@ -1,0 +1,6 @@
+{
+  "name": "Snakes and Ladder",
+  "description": "Exact standalone edition of the Snakes and Ladder classroom learning game with 3D dice, custom questions, trophies, local multiplayer, and CPU mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
